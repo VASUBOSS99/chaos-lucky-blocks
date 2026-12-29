@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:copper_ingot",
+    "minecraft:red_dye",
+    "minecraft:gunpowder"
+  ],
+  "result": {
+    "id": "chaoslucky:shotgun_shell",
+    "count": 4
+  }
+}

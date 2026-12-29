@@ -6,7 +6,15 @@ No Mixins required — built purely on Fabric API events and vanilla registries.
 
 ---
 
-## Direct Downloads (`v1.0.0`)
+## NeoForge Direct Download (`v1.0.0-neoforge`)
+
+No Fabric API required — native NeoForge build for **Minecraft 26.1 (26.1.x)**:
+
+| Loader | Minecraft | Java | NeoForge | Direct JAR Download | ZIP Bundle |
+|---|---|---|---|---|---|
+| **NeoForge** | **26.1.x** (`[26.1,26.2)`) | 25 | `>=26.1.0-beta` | [chaoslucky-1.0.0+neoforge-26.1.jar](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0-neoforge/downloads/v1.0.0-neoforge/chaoslucky-1.0.0+neoforge-26.1.jar) | [neoforge-mc26.1.zip](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0-neoforge/downloads/v1.0.0-neoforge/chaoslucky-1.0.0-neoforge-mc26.1.zip) |
+
+## Fabric Direct Downloads (`v1.0.0`)
 
 Pick **only the single `.jar`** matching your Minecraft version and drop it into `.minecraft/mods/` alongside the matching **Fabric API** jar.
 
@@ -62,7 +70,7 @@ Pick **only the single `.jar`** matching your Minecraft version and drop it into
 Auto-generated on first launch with `maxBlockEditsPerTick`, `milestoneCount`, `finaleMode` (`"boss"`, `"beam"`, `"both"`), `rpgBlockDamage`, `meteorBlockDamage`, `tntBlockDamage`, `maxMobsPerOutcome`, `maxDropsPerOutcome`, `temporaryBlockTtlTicks`, `projectileTtlTicks`, `tierMultipliers`, `outcomeWeights`, and `disabledOutcomes`.
 
 ## Building from Source
-Each folder (`mc-26.4.1/`, `mc-26.3/`, `mc-26.1/`, `mc-1.21.10/`) is a standalone Gradle project:
+Each folder (`neoforge-26.1/`, `mc-26.4.1/`, `mc-26.3/`, `mc-26.1/`, `mc-1.21.10/`) is a standalone Gradle project:
 ```bash
 cd mc-26.4.1
 ./gradlew build
