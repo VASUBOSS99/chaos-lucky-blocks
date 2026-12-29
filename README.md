@@ -6,16 +6,18 @@ No Mixins required — built purely on Fabric API events and vanilla registries.
 
 ---
 
-## Downloads (Release `v1.0.0`)
+## Direct Downloads (`v1.0.0`)
 
-Grab the `.jar` matching your Minecraft version from the [Releases page](https://github.com/VASUBOSS99/chaos-lucky-blocks/releases/tag/v1.0.0) and drop it into `.minecraft/mods/` alongside the matching **Fabric API** jar.
+Pick **only the single `.jar`** matching your Minecraft version and drop it into `.minecraft/mods/` alongside the matching **Fabric API** jar.
 
-| Minecraft | Java | Fabric Loader | Fabric API | Mod JAR |
-|---|---|---|---|---|
-| **26.4.1** | 25 | `>=0.20.1` | `>=0.170.1+26.4.1` | `chaoslucky-1.0.0+26.4.1.jar` |
-| **26.3** | 25 | `>=0.20.1` | `>=0.170.0+26.3` | `chaoslucky-1.0.0+26.3.jar` |
-| **26.1** | 25 | `>=0.20.1` | `>=0.145.1+26.1` | `chaoslucky-1.0.0+26.1.jar` |
-| **1.21.10** | 21 | `>=0.20.1` | `>=0.138.4+1.21.10` | `chaoslucky-1.0.0+1.21.10.jar` |
+| Minecraft | Java | Fabric Loader | Fabric API | Direct JAR Download | ZIP Bundle |
+|---|---|---|---|---|---|
+| **26.4.1** | 25 | `>=0.20.1` | `>=0.170.1+26.4.1` | [chaoslucky-1.0.0+26.4.1.jar](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0/downloads/v1.0.0/chaoslucky-1.0.0+26.4.1.jar) | [mc26.4.1.zip](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0/downloads/v1.0.0/chaoslucky-1.0.0-mc26.4.1.zip) |
+| **26.3** | 25 | `>=0.20.1` | `>=0.170.0+26.3` | [chaoslucky-1.0.0+26.3.jar](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0/downloads/v1.0.0/chaoslucky-1.0.0+26.3.jar) | [mc26.3.zip](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0/downloads/v1.0.0/chaoslucky-1.0.0-mc26.3.zip) |
+| **26.1** | 25 | `>=0.20.1` | `>=0.145.1+26.1` | [chaoslucky-1.0.0+26.1.jar](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0/downloads/v1.0.0/chaoslucky-1.0.0+26.1.jar) | [mc26.1.zip](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0/downloads/v1.0.0/chaoslucky-1.0.0-mc26.1.zip) |
+| **1.21.10** | 21 | `>=0.20.1` | `>=0.138.4+1.21.10` | [chaoslucky-1.0.0+1.21.10.jar](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0/downloads/v1.0.0/chaoslucky-1.0.0+1.21.10.jar) | [mc1.21.10.zip](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0/downloads/v1.0.0/chaoslucky-1.0.0-mc1.21.10.zip) |
+
+- **All-in-one ZIP:** [chaoslucky-1.0.0-ALL-VERSIONS.zip](https://github.com/VASUBOSS99/chaos-lucky-blocks/raw/v1.0.0/downloads/v1.0.0/chaoslucky-1.0.0-ALL-VERSIONS.zip)
 
 > If downloading a `.zip` bundle, unzip it first — Minecraft loads **`.jar`** files inside `mods/`, not `.zip` files.
 
