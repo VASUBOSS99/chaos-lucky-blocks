@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "chaoslucky:block/deadly_lucky_block"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "chaoslucky:block/jackpot_lucky_block"
+    }
+  }
+}

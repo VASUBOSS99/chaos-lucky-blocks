@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "chaoslucky:chaos_lucky_block",
+    "chaoslucky:deadly_lucky_block",
+    "chaoslucky:jackpot_lucky_block"
+  ]
+}

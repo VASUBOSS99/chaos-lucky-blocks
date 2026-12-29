@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "minecraft:firework_rocket"
+  ],
+  "result": {
+    "id": "chaoslucky:rocket_ammo",
+    "count": 2
+  }
+}

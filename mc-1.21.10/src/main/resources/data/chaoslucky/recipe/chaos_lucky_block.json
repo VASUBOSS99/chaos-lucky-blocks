@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GDG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "D": "minecraft:dropper"
+  },
+  "result": {
+    "id": "chaoslucky:chaos_lucky_block",
+    "count": 1
+  }
+}

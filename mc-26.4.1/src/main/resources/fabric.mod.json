@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "chaoslucky",
+	"version": "${version}",
+	"name": "Chaos Lucky Blocks",
+	"description": "Lag-free Lucky Blocks with 40+ outcomes, custom hitscan guns, tactical gadgets, telegraphed deadly traps, finale boss, and the Blade of Chaos PvP sword.",
+	"authors": [
+		"Chaos Lucky Dev"
+	],
+	"license": "MIT",
+	"icon": "assets/chaoslucky/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.chaoslucky.ChaosLuckyMod"
+		],
+		"client": [
+			"com.chaoslucky.client.ChaosLuckyClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4.1",
+		"java": ">=25",
+		"fabric-api": ">=0.170.1"
+	}
+}
